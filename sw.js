@@ -1,5 +1,5 @@
-const CACHE='all-india-school-library-v4';
-const CORE=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./terms.html','./privacy.html'];
+const CACHE='all-india-school-library-v5';
+const CORE=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./terms.html','./privacy.html','./student-guide.html','./papers.html','./contact.html'];
 
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)));
